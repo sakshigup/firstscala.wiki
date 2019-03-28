@@ -18,7 +18,7 @@ Email
 
 ## Notification Flow Diagram
 
-![Alt text](resources/Hd.png?raw=true)
+![](resources/Hd.png?raw=true)
 
 
 
