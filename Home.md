@@ -9,13 +9,9 @@ This page enumerates the details to send email notification to the user.
          "deviceId": <String>, 
          "timestamp": <String>, 
          "temperature": <Double> 
-       }
-   ```
-{
-"deviceId" : <String>,
-"timestamp"​ : <String>,
-"temperature"​ : <Double>
-}
+      }
+```
+
 
 ## Response
 Email
