@@ -3,6 +3,14 @@
 ## Overview
 This page enumerates the details to send email notification to the user.
 ## Sample Data
+
+```
+                    { 
+                       "deviceId": <String>, 
+                       "timestamp": <String>, 
+                       "temperature": <Double> 
+                  }
+   ```
 {
 "deviceId" : <String>,
 "timestamp"​ : <String>,
