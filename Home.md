@@ -15,6 +15,8 @@ Email
 ## Notification Flow Diagram
 ![](resources/Hd.png?raw=true)
 
+<img src="resources/Hd.png" width="350" title="hover text">
+
 ## Error Response(to be logged)
 Status 422: Returned if empty JSON is consumed.
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;          Returned if  JSON format is not correct.
