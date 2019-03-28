@@ -13,9 +13,8 @@ This page enumerates the details to send email notification to the user.
 Email
 
 ## Notification Flow Diagram
-![](resources/Hd.png?raw=true)
 
-<img src="resources/Hd.png" width="350" title="hover text">
+![Alt text](resources/Hd.png?raw=true)
 
 ## Error Response(to be logged)
 Status 422: Returned if empty JSON is consumed.
