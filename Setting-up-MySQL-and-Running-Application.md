@@ -1,12 +1,22 @@
 1. Install MySQL on your system.
+
+
 https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-16-04
 
 2. Start your MySQL server. Provide the password you setup while installing.
 
+mysql -u root -p
+
 
 3. Create the following databases:
+
+
 create database userdb;
+
+
 create database assetdb;
+
+
 create database bookingdb;
 
 4. Create the required tables, follow the below steps:
