@@ -90,7 +90,6 @@ tags VARCHAR(255) DEFAULT NULL, PRIMARY KEY(ordering));
 
 * use bookingdb;
 
-
 **a)**
 create table IF NOT EXISTS snapshot(
 
@@ -120,5 +119,8 @@ message blob DEFAULT NULL,
 
 tags VARCHAR(255) DEFAULT NULL, PRIMARY KEY(ordering));
 <br>
+
+
+
 **5.** Run “sbt runAll” from RAP-Services.
 
