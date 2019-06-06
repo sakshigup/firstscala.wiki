@@ -20,74 +20,9 @@ create database assetdb;
 create database bookingdb;
 
 **4.** Create the required tables, follow the below steps:
-use userdb;
-
-**a)**
-
-create table IF NOT EXISTS snapshot(
-
-persistence_id VARCHAR(255) UNIQUE, 
-
-sequence_number BIGINT(20) UNIQUE, 
-
-created BIGINT(20) DEFAULT NULL, 
-
-snapshot blob DEFAULT NULL, 
-
-PRIMARY KEY(persistence_id, sequence_number));
-
-**b)**
-create table IF NOT EXISTS journal(
-
-ordering BIGINT(20) UNIQUE AUTO_INCREMENT,
-
-deleted BOOLEAN DEFAULT 0, 
-
-persistence_id VARCHAR(255) DEFAULT NULL, 
-
-sequence_number BIGINT(20) DEFAULT NULL, 
-
-message blob DEFAULT NULL, 
-
-tags VARCHAR(255) DEFAULT NULL, PRIMARY KEY(ordering));
 
 
-use assetdb;
-
-**a)**
-
-create table IF NOT EXISTS snapshot(
-
-persistence_id VARCHAR(255) UNIQUE, 
-
-sequence_number BIGINT(20) UNIQUE, 
-
-created BIGINT(20) DEFAULT NULL, 
-
-snapshot blob DEFAULT NULL, 
-
-PRIMARY KEY(persistence_id, sequence_number));
-
-**b)**
-create table IF NOT EXISTS journal(
-
-ordering BIGINT(20) UNIQUE AUTO_INCREMENT,
-
-deleted BOOLEAN DEFAULT 0, 
-
-persistence_id VARCHAR(255) DEFAULT NULL, 
-
-sequence_number BIGINT(20) DEFAULT NULL, 
-
-message blob DEFAULT NULL, 
-
-tags VARCHAR(255) DEFAULT NULL, PRIMARY KEY(ordering));
-
-
-
-
-use bookingdb;
-
+* use userdb;
 
 **a)**
 
@@ -120,5 +55,75 @@ tags VARCHAR(255) DEFAULT NULL, PRIMARY KEY(ordering));
 
 
 
-5. Run “sbt runAll” from RAP-Services.
+* use assetdb;
+
+**a)**
+
+create table IF NOT EXISTS snapshot(
+
+persistence_id VARCHAR(255) UNIQUE, 
+
+sequence_number BIGINT(20) UNIQUE, 
+
+created BIGINT(20) DEFAULT NULL, 
+
+snapshot blob DEFAULT NULL, 
+
+PRIMARY KEY(persistence_id, sequence_number));
+
+
+**b)**
+create table IF NOT EXISTS journal(
+
+ordering BIGINT(20) UNIQUE AUTO_INCREMENT,
+
+deleted BOOLEAN DEFAULT 0, 
+
+persistence_id VARCHAR(255) DEFAULT NULL, 
+
+sequence_number BIGINT(20) DEFAULT NULL, 
+
+message blob DEFAULT NULL, 
+
+tags VARCHAR(255) DEFAULT NULL, PRIMARY KEY(ordering));
+
+
+
+
+* use bookingdb;
+
+
+**a)**
+
+create table IF NOT EXISTS snapshot(
+
+persistence_id VARCHAR(255) UNIQUE, 
+
+sequence_number BIGINT(20) UNIQUE, 
+
+created BIGINT(20) DEFAULT NULL, 
+
+snapshot blob DEFAULT NULL, 
+
+PRIMARY KEY(persistence_id, sequence_number));
+
+
+**b)**
+create table IF NOT EXISTS journal(
+
+ordering BIGINT(20) UNIQUE AUTO_INCREMENT,
+
+deleted BOOLEAN DEFAULT 0, 
+
+persistence_id VARCHAR(255) DEFAULT NULL, 
+
+sequence_number BIGINT(20) DEFAULT NULL, 
+
+message blob DEFAULT NULL, 
+
+tags VARCHAR(255) DEFAULT NULL, PRIMARY KEY(ordering));
+
+
+
+**5.** Run “sbt runAll” from RAP-Services.
 
