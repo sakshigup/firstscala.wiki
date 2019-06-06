@@ -54,6 +54,8 @@ tags VARCHAR(255) DEFAULT NULL, PRIMARY KEY(ordering));
 
 
 
+
+
 * use assetdb;
 
 **a)**
@@ -84,6 +86,8 @@ sequence_number BIGINT(20) DEFAULT NULL,
 message blob DEFAULT NULL, 
 
 tags VARCHAR(255) DEFAULT NULL, PRIMARY KEY(ordering));
+
+
 
 
 
@@ -119,6 +123,8 @@ sequence_number BIGINT(20) DEFAULT NULL,
 message blob DEFAULT NULL, 
 
 tags VARCHAR(255) DEFAULT NULL, PRIMARY KEY(ordering));
+
+
 
 
 
