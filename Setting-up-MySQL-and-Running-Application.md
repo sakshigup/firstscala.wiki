@@ -51,11 +51,8 @@ sequence_number BIGINT(20) DEFAULT NULL,
 message blob DEFAULT NULL, 
 
 tags VARCHAR(255) DEFAULT NULL, PRIMARY KEY(ordering));
-
-
-
-
-
+<br>
+<br>
 * use assetdb;
 
 **a)**
@@ -88,10 +85,8 @@ message blob DEFAULT NULL,
 tags VARCHAR(255) DEFAULT NULL, PRIMARY KEY(ordering));
 
 
-
-
-
-
+<br>
+<br>
 * use bookingdb;
 
 
