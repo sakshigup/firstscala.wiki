@@ -84,8 +84,6 @@ message blob DEFAULT NULL,
 
 tags VARCHAR(255) DEFAULT NULL, PRIMARY KEY(ordering));
 
-
-<br>
 <br>
 * use bookingdb;
 
