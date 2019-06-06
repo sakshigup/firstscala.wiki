@@ -24,8 +24,7 @@ create database bookingdb;
 
 * use userdb;
 
-**a)**
-
+**a)** 
 create table IF NOT EXISTS snapshot(
 
 persistence_id VARCHAR(255) UNIQUE, 
@@ -58,7 +57,6 @@ tags VARCHAR(255) DEFAULT NULL, PRIMARY KEY(ordering));
 * use assetdb;
 
 **a)**
-
 create table IF NOT EXISTS snapshot(
 
 persistence_id VARCHAR(255) UNIQUE, 
@@ -94,7 +92,6 @@ tags VARCHAR(255) DEFAULT NULL, PRIMARY KEY(ordering));
 
 
 **a)**
-
 create table IF NOT EXISTS snapshot(
 
 persistence_id VARCHAR(255) UNIQUE, 
